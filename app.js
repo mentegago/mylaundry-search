@@ -140,7 +140,7 @@ function buildCardHTML(song) {
         <div class="card-romaji">${esc(song.romaji_title)}</div>
         <div class="card-artist">${esc(song.artist)}</div>
         <div class="card-romaji-artist">${esc(song.romaji_artist)}</div>
-        ${song.comment ? `<div class="card-comment" title="${esc(song.comment)}">${esc(song.comment)}</div>` : ''}
+        ${(song.comment || song.en_comment) ? `<div class="card-comment">${song.comment ? `<div class="comment-jp">${esc(song.comment)}</div>` : ''}${song.en_comment ? `<div class="comment-en">${esc(song.en_comment)}</div>` : ''}</div>` : ''}
       </div>
     </div>
     <div class="card-levels">${buildLevelRows(song)}</div>

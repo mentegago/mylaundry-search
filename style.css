@@ -260,14 +260,40 @@ body {
 }
 
 .card-comment {
+  margin-top: 4px;
+}
+.comment-jp {
   font-size: 0.7rem;
   color: #a050c0;
-  margin-top: 4px;
   font-style: italic;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+.comment-en {
+  font-size: 0.68rem;
+  color: #b888d8;
+  margin-top: 3px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.comment-en::before {
+  content: 'EN';
+  display: inline-block;
+  font-size: 0.55rem;
+  font-weight: 900;
+  font-style: normal;
+  background: #ecdff8;
+  color: #a050c0;
+  border-radius: 4px;
+  padding: 2px 4px;
+  margin-right: 5px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
 }
 
 /* ===== LEVEL PILLS ===== */

@@ -24974,7 +24974,8 @@
     "msr_code": "63a",
     "lev_utage": "12",
     "kanji": "協",
-    "comment": "リア充専用譜面だよ！リア充向けだってば！"
+    "comment": "リア充専用譜面だよ！リア充向けだってば！",
+    "en_comment": "This chart is for popular kids only! I’m telling you, it’s for popular kids!"
   },
   {
     "title": "[蛸]チルノのパーフェクトさんすう教室",
@@ -24990,7 +24991,8 @@
     "msr_code": "62f",
     "lev_utage": "12+",
     "kanji": "蛸",
-    "comment": "パーフェクトホールド教室"
+    "comment": "パーフェクトホールド教室",
+    "en_comment": "Perfect Hold Classroom"
   },
   {
     "title": "[星]しゅわスパ大作戦☆",
@@ -25006,7 +25008,8 @@
     "msr_code": "62c",
     "lev_utage": "13",
     "kanji": "星",
-    "comment": "☆TAP大作戦☆"
+    "comment": "☆TAP大作戦☆",
+    "en_comment": "☆TAP Operation☆"
   },
   {
     "title": "[蛸]時空を超えて久しぶり！",
@@ -25022,7 +25025,8 @@
     "msr_code": "5fc",
     "lev_utage": "12+",
     "kanji": "蛸",
-    "comment": "つなげたりして消すぷよ（令和最新版）"
+    "comment": "つなげたりして消すぷよ（令和最新版）",
+    "en_comment": "Connect-and-clear Puyo Puyo (Reiwa latest version)"
   },
   {
     "title": "[宴]セガサターン起動音[H.][Remix]",
@@ -25038,7 +25042,8 @@
     "msr_code": "630",
     "lev_utage": "13+",
     "kanji": "宴",
-    "comment": "回転タップ検定起動音"
+    "comment": "回転タップ検定起動音",
+    "en_comment": "Rotating Tap Certification Startup Sound"
   },
   {
     "title": "[は]Garakuta Doll Play",
@@ -25054,7 +25059,8 @@
     "msr_code": "632",
     "lev_utage": "14",
     "kanji": "は",
-    "comment": "はっぴーの若干ストイック気味版"
+    "comment": "はっぴーの若干ストイック気味版",
+    "en_comment": "A slightly more stoic version of Happy"
   },
   {
     "title": "[宴]CYCLES",
@@ -25070,7 +25076,8 @@
     "msr_code": "62d",
     "lev_utage": "13",
     "kanji": "宴",
-    "comment": "いつもより多く回っております"
+    "comment": "いつもより多く回っております",
+    "en_comment": "Spinning more than usual"
   },
   {
     "title": "[狂]タカハせ！名人マン",
@@ -25086,7 +25093,8 @@
     "msr_code": "637",
     "lev_utage": "14+",
     "kanji": "狂",
-    "comment": "名人マンよくばりセット"
+    "comment": "名人マンよくばりセット",
+    "en_comment": "Meijin Man’s deluxe set"
   },
   {
     "title": "[宴]Oshama Scramble!",
@@ -25102,7 +25110,8 @@
     "msr_code": "639",
     "lev_utage": "13",
     "kanji": "宴",
-    "comment": "Let's Party Night !"
+    "comment": "Let's Party Night !",
+    "en_comment": "Let's Party Night!"
   },
   {
     "title": "[蔵]Glorious Crown",
@@ -25118,7 +25127,8 @@
     "msr_code": "638",
     "lev_utage": "14+",
     "kanji": "蔵",
-    "comment": "チャンさんの初稿シリーズ～王～"
+    "comment": "チャンさんの初稿シリーズ～王～",
+    "en_comment": "Chan’s First Draft Series ~King~"
   },
   {
     "title": "[協]恋愛裁判",
@@ -25134,7 +25144,8 @@
     "msr_code": "63b",
     "lev_utage": "13",
     "kanji": "協",
-    "comment": "リア充向け譜面　～爆発しろ～"
+    "comment": "リア充向け譜面　～爆発しろ～",
+    "en_comment": "Chart for popular kids ~Go explode~"
   },
   {
     "title": "[覚]東京リアルワールド",
@@ -25150,7 +25161,8 @@
     "msr_code": "62e",
     "lev_utage": "12",
     "kanji": "覚",
-    "comment": "なぞる順番を覚えるゲーム(初級編)"
+    "comment": "なぞる順番を覚えるゲーム(初級編)",
+    "en_comment": "A game to memorize the tracing order (beginner edition)"
   },
   {
     "title": "[協]Hand in Hand",
@@ -25166,7 +25178,8 @@
     "msr_code": "63d",
     "lev_utage": "13",
     "kanji": "協",
-    "comment": "Hand in Hand in Hand in Hand"
+    "comment": "Hand in Hand in Hand in Hand",
+    "en_comment": "Hand in Hand in Hand in Hand"
   },
   {
     "title": "[疑]DETARAME ROCK&ROLL THEORY",
@@ -25182,7 +25195,8 @@
     "msr_code": "636",
     "lev_utage": "13",
     "kanji": "疑",
-    "comment": "スライドの発射タイミング 速度がデタラメ"
+    "comment": "スライドの発射タイミング 速度がデタラメ",
+    "en_comment": "The slide firing timing and speed are all over the place"
   },
   {
     "title": "[協]疾走あんさんぶる",
@@ -25198,7 +25212,8 @@
     "msr_code": "63c",
     "lev_utage": "14",
     "kanji": "協",
-    "comment": "なりきれ！プリズムリバー三姉妹"
+    "comment": "なりきれ！プリズムリバー三姉妹",
+    "en_comment": "Become the Prismriver Sisters!"
   },
   {
     "title": "[幸]犬日和。(はっぴー歌唱Ver)",
@@ -25214,7 +25229,8 @@
     "msr_code": "60d",
     "lev_utage": "13",
     "kanji": "幸",
-    "comment": "HOLDだけでがんばろうとした。"
+    "comment": "HOLDだけでがんばろうとした。",
+    "en_comment": "I tried to make do with just HOLD notes."
   },
   {
     "title": "[宴]Oshama Scramble! (Cranky Remix)",
@@ -25230,7 +25246,8 @@
     "msr_code": "624",
     "lev_utage": "14+",
     "kanji": "宴",
-    "comment": "ぼくらのかんがえたさいきょうのまいまい"
+    "comment": "ぼくらのかんがえたさいきょうのまいまい",
+    "en_comment": "The strongest maimai we came up with"
   },
   {
     "title": "[耐]Space Harrier Main Theme [Reborn]",
@@ -25246,7 +25263,8 @@
     "msr_code": "62b",
     "lev_utage": "14+",
     "kanji": "耐",
-    "comment": "HOLDがSQUILLAに！？"
+    "comment": "HOLDがSQUILLAに！？",
+    "en_comment": "HOLD turned into SQUILLA!?"
   },
   {
     "title": "[甘]スイートマジック",
@@ -25262,7 +25280,8 @@
     "msr_code": "611",
     "lev_utage": "12",
     "kanji": "甘",
-    "comment": "そんな「甘い魔法」"
+    "comment": "そんな「甘い魔法」",
+    "en_comment": "That kind of “Sweet Magic”"
   },
   {
     "title": "[J]Garakuta Doll Play",
@@ -25278,7 +25297,8 @@
     "msr_code": "631",
     "lev_utage": "14",
     "kanji": "J",
-    "comment": "Jackの現代風アレンジ版"
+    "comment": "Jackの現代風アレンジ版",
+    "en_comment": "Jack’s modern-style arrangement"
   },
   {
     "title": "[回]ダブルラリアット",
@@ -25295,7 +25315,8 @@
     "lev_utage": "13",
     "kanji": "回",
     "comment": "今から振り回しますので離れていてください",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "I’m about to swing this around, so please stand back"
   },
   {
     "title": "[習]からくりピエロ",
@@ -25311,7 +25332,8 @@
     "msr_code": "5f3",
     "lev_utage": "11",
     "kanji": "習",
-    "comment": "片手でなぞる　それが答えでしょ"
+    "comment": "片手でなぞる　それが答えでしょ",
+    "en_comment": "Tracing with one hand — that’s the answer, right?"
   },
   {
     "title": "[鏡]MIRROR of MAGIC",
@@ -25327,7 +25349,8 @@
     "msr_code": "5f6",
     "lev_utage": "12",
     "kanji": "鏡",
-    "comment": "MIRROR of ADVANCED(↻)"
+    "comment": "MIRROR of ADVANCED(↻)",
+    "en_comment": "MIRROR of ADVANCED (↻)"
   },
   {
     "title": "[習]ウミユリ海底譚",
@@ -25343,7 +25366,8 @@
     "msr_code": "61d",
     "lev_utage": "12+",
     "kanji": "習",
-    "comment": "ウミユリ練習譚"
+    "comment": "ウミユリ練習譚",
+    "en_comment": "Umi Yuri Practice Tale"
   },
   {
     "title": "[宴]Wonderland Wars　オープニング",
@@ -25359,7 +25383,8 @@
     "msr_code": "5ec",
     "lev_utage": "10",
     "kanji": "宴",
-    "comment": "BASIC（当時は宴という枠が無かった）"
+    "comment": "BASIC（当時は宴という枠が無かった）",
+    "en_comment": "BASIC (back then, there was no “Utage” category)"
   },
   {
     "title": "[奏]洗脳",
@@ -25376,7 +25401,8 @@
     "lev_utage": "12+",
     "kanji": "奏",
     "comment": "知ってた？元祖デュエット譜面",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Did you know? The original duet chart"
   },
   {
     "title": "[奏]チュルリラ・チュルリラ・ダッダッダ！",
@@ -25393,7 +25419,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "生き残るのはどっちだッ？？？",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Which one will survive???"
   },
   {
     "title": "[協]エイリアンエイリアン",
@@ -25410,7 +25437,8 @@
     "lev_utage": "13",
     "kanji": "協",
     "comment": "中央で踊るダンサー、急募。",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Dancer needed urgently to dance in the center."
   },
   {
     "title": "[一]もうみんなしねばいいのに",
@@ -25426,7 +25454,8 @@
     "msr_code": "5f8",
     "lev_utage": "14+",
     "kanji": "一",
-    "comment": "どいつもこいつもリア充しやがって！"
+    "comment": "どいつもこいつもリア充しやがって！",
+    "en_comment": "Every last one of you is being all popular and happy!"
   },
   {
     "title": "[邪]アマノジャクリバース feat. ｙｔｒ",
@@ -25442,7 +25471,8 @@
     "msr_code": "5f7",
     "lev_utage": "13+",
     "kanji": "邪",
-    "comment": "ぜたっ作を面譜なルワジイ"
+    "comment": "ぜたっ作を面譜なルワジイ",
+    "en_comment": "Zeta-style face chart Ruwaji"
   },
   {
     "title": "[協]Seyana. ～何でも言うことを聞いてくれるアカネチャン～",
@@ -25459,7 +25489,8 @@
     "lev_utage": "13",
     "kanji": "協",
     "comment": "さらに言うことを聞いてくれるアカネチャン",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Akane-chan who listens even better"
   },
   {
     "title": "[疑]ロキ",
@@ -25475,7 +25506,8 @@
     "msr_code": "628",
     "lev_utage": "13",
     "kanji": "疑",
-    "comment": "デタラメのロックンロール"
+    "comment": "デタラメのロックンロール",
+    "en_comment": "Random Rock ’n’ Roll"
   },
   {
     "title": "[奏]クレイジークレイジーダンサーズ",
@@ -25492,7 +25524,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "舞 踊れ SAD-NO 踊れ",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Dance, dance, SAD-NO, dance"
   },
   {
     "title": "[破]テレパシ",
@@ -25508,7 +25541,8 @@
     "msr_code": "5f4",
     "lev_utage": "14",
     "kanji": "破",
-    "comment": "ミクの波形って可愛いんですよ"
+    "comment": "ミクの波形って可愛いんですよ",
+    "en_comment": "Miku’s waveform is really cute"
   },
   {
     "title": "[協]太陽系デスコ",
@@ -25524,7 +25558,8 @@
     "msr_code": "61e",
     "lev_utage": "11+",
     "kanji": "協",
-    "comment": "一緒にデスコ"
+    "comment": "一緒にデスコ",
+    "en_comment": "Let’s go to the disco together"
   },
   {
     "title": "[回]ハム太郎とっとこうた",
@@ -25540,7 +25575,8 @@
     "msr_code": "612",
     "lev_utage": "13",
     "kanji": "回",
-    "comment": "まわると　うれしいね"
+    "comment": "まわると　うれしいね",
+    "en_comment": "It makes me happy when it spins"
   },
   {
     "title": "[奏]マイオドレ！舞舞タイム",
@@ -25557,7 +25593,8 @@
     "lev_utage": "12+",
     "kanji": "奏",
     "comment": "一緒に！舞舞タイム！",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Together! MaiMai Time!"
   },
   {
     "title": "[藍]絶え間なく藍色",
@@ -25573,7 +25610,8 @@
     "msr_code": "5fa",
     "lev_utage": "13",
     "kanji": "藍",
-    "comment": "絶え間なく青色"
+    "comment": "絶え間なく青色",
+    "en_comment": "Endless Blue"
   },
   {
     "title": "[星]ほしぞらスペクタクル",
@@ -25589,7 +25627,8 @@
     "msr_code": "613",
     "lev_utage": "14",
     "kanji": "星",
-    "comment": "ほしだけスペクタクル"
+    "comment": "ほしだけスペクタクル",
+    "en_comment": "Starry Spectacle"
   },
   {
     "title": "[奏]テレキャスタービーボーイ",
@@ -25606,7 +25645,8 @@
     "lev_utage": "12+",
     "kanji": "奏",
     "comment": "誰か一緒に舞わないか？",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Won’t someone dance with me?"
   },
   {
     "title": "[協]ラグトレイン",
@@ -25623,7 +25663,8 @@
     "lev_utage": "13",
     "kanji": "協",
     "comment": "＼みんなでラグトレイン再現チャレンジ／",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "\\Let’s all try recreating Lag Train!/"
   },
   {
     "title": "[奏]アカツキアライヴァル",
@@ -25640,7 +25681,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "ライバル譜面",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Rival Chart"
   },
   {
     "title": "[片]神々が恋した幻想郷",
@@ -25656,7 +25698,8 @@
     "msr_code": "614",
     "lev_utage": "14",
     "kanji": "片",
-    "comment": "神々が恋したトリル郷"
+    "comment": "神々が恋したトリル郷",
+    "en_comment": "The Trill Village the Gods Fell in Love With"
   },
   {
     "title": "[奏]アンビバレンス",
@@ -25673,7 +25716,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "アンビバレンスな私なの",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "I’m such an ambivalent me"
   },
   {
     "title": "[即]チューリングの跡",
@@ -25689,7 +25733,8 @@
     "msr_code": "610",
     "lev_utage": "13",
     "kanji": "即",
-    "comment": "実際はBPM360らしいので…"
+    "comment": "実際はBPM360らしいので…",
+    "en_comment": "Apparently it’s actually BPM 360, so..."
   },
   {
     "title": "[爆]Love's Theme of BADASS ～バッド・アス 愛のテーマ～",
@@ -25705,7 +25750,8 @@
     "msr_code": "615",
     "lev_utage": "14",
     "kanji": "爆",
-    "comment": "爆発は好きか！？"
+    "comment": "爆発は好きか！？",
+    "en_comment": "Do you like explosions!?"
   },
   {
     "title": "[奏]ヒトガタ",
@@ -25722,7 +25768,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "ココロを叫べ!",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Shout your heart out!"
   },
   {
     "title": "[協]三妖精SAY YA!!!",
@@ -25738,7 +25785,8 @@
     "msr_code": "622",
     "lev_utage": "13",
     "kanji": "協",
-    "comment": "君たちが三妖精だ！！！"
+    "comment": "君たちが三妖精だ！！！",
+    "en_comment": "You three are the Three Fairies!!!"
   },
   {
     "title": "[覚]Hainuwele",
@@ -25754,7 +25802,8 @@
     "msr_code": "605",
     "lev_utage": "13+",
     "kanji": "覚",
-    "comment": "maimai でらっくす版覚譜面もほしかった"
+    "comment": "maimai でらっくす版覚譜面もほしかった",
+    "en_comment": "I wanted a maimai DX version of the memorization chart too"
   },
   {
     "title": "[覚]スカーレット警察のゲットーパトロール24時",
@@ -25771,7 +25820,8 @@
     "lev_utage": "12",
     "kanji": "覚",
     "comment": "隣を見てなぞる順番を覚えるゲーム（初級）",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "A game to memorize the tracing order by looking at the side (beginner)"
   },
   {
     "title": "[回]回る空うさぎ",
@@ -25787,7 +25837,8 @@
     "msr_code": "62a",
     "lev_utage": "11",
     "kanji": "回",
-    "comment": "くるくる回る、お星さま。"
+    "comment": "くるくる回る、お星さま。",
+    "en_comment": "A twirling little star."
   },
   {
     "title": "[餡]隠密あんみつDX",
@@ -25803,7 +25854,8 @@
     "msr_code": "5fe",
     "lev_utage": "12+",
     "kanji": "餡",
-    "comment": "いい感じに同時押しするといい感じになる！"
+    "comment": "いい感じに同時押しするといい感じになる！",
+    "en_comment": "If you hit the chords nicely, it’ll feel nice!"
   },
   {
     "title": "[蛸]不機嫌なスリーカード",
@@ -25819,7 +25871,8 @@
     "msr_code": "618",
     "lev_utage": "13",
     "kanji": "蛸",
-    "comment": "秘密を握った　真実を　魅せてあげる"
+    "comment": "秘密を握った　真実を　魅せてあげる",
+    "en_comment": "I’ll show you the truth I’ve got hidden in my hands"
   },
   {
     "title": "[両]はんぶんこ",
@@ -25835,7 +25888,8 @@
     "msr_code": "620",
     "lev_utage": "12",
     "kanji": "両",
-    "comment": "もう一人じゃないから"
+    "comment": "もう一人じゃないから",
+    "en_comment": "Because I’m not alone anymore"
   },
   {
     "title": "[息]ノンブレス・オブリージュ",
@@ -25851,7 +25905,8 @@
     "msr_code": "629",
     "lev_utage": "13+",
     "kanji": "息",
-    "comment": "息が詰まる息が詰まる息が詰まる息が詰まる"
+    "comment": "息が詰まる息が詰まる息が詰まる息が詰まる",
+    "en_comment": "I can’t breathe, I can’t breathe, I can’t breathe, I can’t breathe"
   },
   {
     "title": "[逆]WE'RE BACK!!",
@@ -25867,7 +25922,8 @@
     "msr_code": "604",
     "lev_utage": "12+",
     "kanji": "逆",
-    "comment": "SLIDE BACK!!"
+    "comment": "SLIDE BACK!!",
+    "en_comment": "SLIDE BACK!!"
   },
   {
     "title": "[協]青春コンプレックス",
@@ -25884,7 +25940,8 @@
     "lev_utage": "14+",
     "kanji": "協",
     "comment": "バンドメンバーを集めて挑め！（ヒーロー級）",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Gather your band members and take it on! (Hero level)"
   },
   {
     "title": "[奏]さくゆいたいそう",
@@ -25901,7 +25958,8 @@
     "lev_utage": "12+",
     "kanji": "奏",
     "comment": "2人合わせてさくゆいたいそう",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "SakuYui exercise for two"
   },
   {
     "title": "[耐]星界ちゃんと可不ちゃんのおつかい合騒曲",
@@ -25917,7 +25975,8 @@
     "msr_code": "601",
     "lev_utage": "14",
     "kanji": "耐",
-    "comment": "せかせかせかせかせかせかせかせかせかせか"
+    "comment": "せかせかせかせかせかせかせかせかせかせか",
+    "en_comment": "Hurrying, hurrying, hurrying, hurrying, hurrying, hurrying, hurrying, hurrying, hurrying, hurrying"
   },
   {
     "title": "[奏]のじゃロリック",
@@ -25934,7 +25993,8 @@
     "lev_utage": "13",
     "kanji": "奏",
     "comment": "のじゃロリックがはじまるぞ",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "The noja-lolic is about to begin"
   },
   {
     "title": "[音]ラビットホール",
@@ -25950,7 +26010,8 @@
     "msr_code": "5fd",
     "lev_utage": "13+",
     "kanji": "音",
-    "comment": "～音取りほぼMAXバージョン～"
+    "comment": "～音取りほぼMAXバージョン～",
+    "en_comment": "~Almost max note-capture version~"
   },
   {
     "title": "[匿]匿名M",
@@ -25967,7 +26028,8 @@
     "lev_utage": "13+",
     "kanji": "匿",
     "comment": "本日はインタビューよろしくお願いいたします",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Thank you for agreeing to the interview today"
   },
   {
     "title": "[嘘]ライアーダンサー",
@@ -25983,7 +26045,8 @@
     "msr_code": "617",
     "lev_utage": "12+",
     "kanji": "嘘",
-    "comment": "嘘に踊れ"
+    "comment": "嘘に踊れ",
+    "en_comment": "Dance to the lies"
   },
   {
     "title": "[協]Ultimate taste",
@@ -26000,7 +26063,8 @@
     "lev_utage": "13+",
     "kanji": "協",
     "comment": "みんなでFull Flavor!",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Full Flavor for everyone!"
   },
   {
     "title": "[X]人マニア",
@@ -26016,7 +26080,8 @@
     "msr_code": "616",
     "lev_utage": "14",
     "kanji": "X",
-    "comment": "人（の初見姿観察推奨）マニア"
+    "comment": "人（の初見姿観察推奨）マニア",
+    "en_comment": "People Manic (recommended to observe their first-time reactions)"
   },
   {
     "title": "[音]snooze",
@@ -26032,7 +26097,8 @@
     "msr_code": "5fb",
     "lev_utage": "13+",
     "kanji": "音",
-    "comment": "～音取りほぼMAXバージョン～"
+    "comment": "～音取りほぼMAXバージョン～",
+    "en_comment": "~Almost max note-capture version~"
   },
   {
     "title": "[音]On your mark (104期 Ver.)",
@@ -26048,7 +26114,8 @@
     "msr_code": "5f1",
     "lev_utage": "13+",
     "kanji": "音",
-    "comment": "～音取りほぼMAXバージョン～"
+    "comment": "～音取りほぼMAXバージョン～",
+    "en_comment": "~Almost max note-capture version~"
   },
   {
     "title": "[助]メズマライザー",
@@ -26065,7 +26132,8 @@
     "lev_utage": "13+",
     "kanji": "助",
     "comment": "誰か、助けてね(^^♪",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Somebody, help me, okay?(^^♪"
   },
   {
     "title": "[好]好きな惣菜発表ドラゴン",
@@ -26081,7 +26149,8 @@
     "msr_code": "607",
     "lev_utage": "14",
     "kanji": "好",
-    "comment": "好きな譜面発表Luxizhel"
+    "comment": "好きな譜面発表Luxizhel",
+    "en_comment": "Favorite Chart Announcement: Luxizhel"
   },
   {
     "title": "[騒]ありきたりな恋の歌",
@@ -26098,7 +26167,8 @@
     "lev_utage": "13+",
     "kanji": "騒",
     "comment": "花隈の歌は可愛いし小春六花はマジでうるさい",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Hanakuma’s singing is cute, and Koharu Rikka is seriously loud"
   },
   {
     "title": "[耐]死ぬな！",
@@ -26114,7 +26184,8 @@
     "msr_code": "5ff",
     "lev_utage": "13",
     "kanji": "耐",
-    "comment": "命はひとつ"
+    "comment": "命はひとつ",
+    "en_comment": "You only get one life"
   },
   {
     "title": "[音]テトリス",
@@ -26130,7 +26201,8 @@
     "msr_code": "5f2",
     "lev_utage": "13",
     "kanji": "音",
-    "comment": "～音取りほぼMAXバージョン～"
+    "comment": "～音取りほぼMAXバージョン～",
+    "en_comment": "~Almost max note-capture version~"
   },
   {
     "title": "[充]エンジェル ドリーム",
@@ -26147,7 +26219,8 @@
     "lev_utage": "11",
     "kanji": "充",
     "comment": "目と目を合わせて舞を分け合おう",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Let’s meet eyes and share the dance"
   },
   {
     "title": "[r]Garakuta Doll Play",
@@ -26163,7 +26236,8 @@
     "msr_code": "633",
     "lev_utage": "14",
     "kanji": "r",
-    "comment": "rioNのスライド筋マシマシ版"
+    "comment": "rioNのスライド筋マシマシ版",
+    "en_comment": "rioN’s extra-slide-muscle version"
   },
   {
     "title": "[宴]Wonderland Wars　オープニング",
@@ -26179,7 +26253,8 @@
     "msr_code": "5ed",
     "lev_utage": "11",
     "kanji": "宴",
-    "comment": "ADVANCED（時代なので、急ぎで）"
+    "comment": "ADVANCED（時代なので、急ぎで）",
+    "en_comment": "ADVANCED (since it’s the era, in a hurry)"
   },
   {
     "title": "[協]青春コンプレックス",
@@ -26196,7 +26271,8 @@
     "lev_utage": "13",
     "kanji": "協",
     "comment": "バンドメンバーを集めて楽しもう！（入門編）",
-    "buddy": "○"
+    "buddy": "○",
+    "en_comment": "Gather your band members and have fun! (introductory edition)"
   },
   {
     "title": "[譜]好きな惣菜発表ドラゴン",
@@ -26212,7 +26288,8 @@
     "msr_code": "608",
     "lev_utage": "14",
     "kanji": "譜",
-    "comment": "好きな譜面発表サファ太"
+    "comment": "好きな譜面発表サファ太",
+    "en_comment": "Favorite Chart Announcement: Safata"
   },
   {
     "title": "[玉]Garakuta Doll Play",
@@ -26228,7 +26305,8 @@
     "msr_code": "634",
     "lev_utage": "14+",
     "kanji": "玉",
-    "comment": "玉子豆腐のチュウニリスペクト版"
+    "comment": "玉子豆腐のチュウニリスペクト版",
+    "en_comment": "Tamagodofu’s CHUNITHM-inspired version"
   },
   {
     "title": "[宴]Wonderland Wars　オープニング",
@@ -26244,7 +26322,8 @@
     "msr_code": "5ee",
     "lev_utage": "12",
     "kanji": "宴",
-    "comment": "EXPERT（全難度を作成した訳です）"
+    "comment": "EXPERT（全難度を作成した訳です）",
+    "en_comment": "EXPERT (because all difficulty levels were made)"
   },
   {
     "title": "[面]好きな惣菜発表ドラゴン",
@@ -26260,7 +26339,8 @@
     "msr_code": "609",
     "lev_utage": "14",
     "kanji": "面",
-    "comment": "好きな譜面発表鳩ホルダー"
+    "comment": "好きな譜面発表鳩ホルダー",
+    "en_comment": "Favorite Chart Announcement: Pigeon Holder"
   },
   {
     "title": "[某]Garakuta Doll Play",
@@ -26276,7 +26356,8 @@
     "msr_code": "635",
     "lev_utage": "14+",
     "kanji": "某",
-    "comment": "パリピS氏のやべーやつ版"
+    "comment": "パリピS氏のやべーやつ版",
+    "en_comment": "Party-people Mr. S’s crazy version"
   },
   {
     "title": "[宴]Wonderland Wars　オープニング",
@@ -26292,7 +26373,8 @@
     "msr_code": "5ef",
     "lev_utage": "13",
     "kanji": "宴",
-    "comment": "MASTER（チャン氏のReMASが）"
+    "comment": "MASTER（チャン氏のReMASが）",
+    "en_comment": "MASTER (because Chan’s ReMAS...)"
   },
   {
     "title": "[発]好きな惣菜発表ドラゴン",
@@ -26308,7 +26390,8 @@
     "msr_code": "60a",
     "lev_utage": "13+",
     "kanji": "発",
-    "comment": "好きな譜面発表メロンポップ"
+    "comment": "好きな譜面発表メロンポップ",
+    "en_comment": "Favorite Chart Announcement: Melon Pop"
   },
   {
     "title": "[宴]Wonderland Wars　オープニング",
@@ -26324,7 +26407,8 @@
     "msr_code": "5f0",
     "lev_utage": "14",
     "kanji": "宴",
-    "comment": "Re:MASTER（一番先にできた譜面！）"
+    "comment": "Re:MASTER（一番先にできた譜面！）",
+    "en_comment": "Re:MASTER (the first chart that was made!)"
   },
   {
     "title": "[表]好きな惣菜発表ドラゴン",
@@ -26340,7 +26424,8 @@
     "msr_code": "60b",
     "lev_utage": "13+",
     "kanji": "表",
-    "comment": "好きな譜面発表きょむりん"
+    "comment": "好きな譜面発表きょむりん",
+    "en_comment": "Favorite Chart Announcement: Kyomurin"
   },
   {
     "title": "[龍]好きな惣菜発表ドラゴン",
@@ -26356,6 +26441,7 @@
     "msr_code": "60c",
     "lev_utage": "13+",
     "kanji": "龍",
-    "comment": "好きな譜面発表アマリリス"
+    "comment": "好きな譜面発表アマリリス",
+    "en_comment": "Favorite Chart Announcement: Amaryllis"
   }
 ]
